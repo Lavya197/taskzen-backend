@@ -10,9 +10,10 @@ import settingsRoutes from "./routes/settings.js";
 import activityRoutes from "./routes/activity.js";
 import activityDashboardRoutes from "./routes/activityDashboard.js";
 
+
 const app = express();
 
-app.use(cors({ origin: "http://localhost:3000", credentials: true }));
+app.use(cors({ origin: "https://taskzen-dev.onrender.com", credentials: true }));
 app.use(express.json());
 
 // Routes
